@@ -20,79 +20,83 @@ that level of understanding is here, **with us**. The FedRAMP Cybersecurity Serv
 FedRAMP as you rotate between learning, performing FedRAMP Certifications, supporting the FedRAMP experience with
 stakeholders, improving policy and guidance, and helping agencies adopt cloud services.
 
-## Compare the Roles
+## Apply Now!
 
-**Check the live USAJOBS posting for your grade** to see whether it's open. Look up the exact application cutoff,
-closing date and locality pay there. We review candidates every two weeks. GSA sets the application cutoffs separately.
+!!! success "Positions are open right now on USAJOBS!"
 
-| Grade | Role title | Annual salary range | Primary hub locations | USAJOBS |
-| --- | --- | --- | --- | --- |
-| GS-13 | [AI Software Engineer](#gs-13-ai-software-engineer-security-engineer) | $117,284–$172,980 | DC (preferred) + 7 hubs | [883691200][gs-13] |
-| GS-14 | [Senior AI Software Engineer](#gs-14-senior-ai-software-engineer-senior-security-engineer) | $138,595–$197,200 | DC (preferred) + 7 hubs | [883693300][gs-14] |
-| GS-15 | [Principal AI Software Engineer](#gs-15-principal-ai-software-engineer-lead-security-engineer) | $163,023–$197,200 | DC (preferred) + 7 hubs | [883695200][gs-15] |
+    This isn't a pitch for a future hiring action - the hiring is in progress and happening in
+    rolling cycles every two weeks. GSA's goal is to make this the fastest hiring and onboarding
+    action in GSA history.
 
-[gs-13]: https://www.usajobs.gov/job/883691200
-[gs-14]: https://www.usajobs.gov/job/883693300
-[gs-15]: https://www.usajobs.gov/job/883695200
+    - [GS-15 Principal AI Software Engineer (Lead Security Engineer)](#gs-15-principal-ai-software-engineer-lead-security-engineer)
+    - [GS-14 Senior AI Software Engineer (Senior Security Engineer)](#gs-14-senior-ai-software-engineer-senior-security-engineer)
+    - [GS-13 AI Software Engineer (Security Engineer)](#gs-13-ai-software-engineer-security-engineer)
 
-!!! warning "Plan on working in a GSA hub office five days a week."
+FedRAMP is hiring security engineers from a "shared certificate" - that means GSA is making 50+
+engineering-focused hires across many different programs at the same time via a standardized process.
+This lets us move much faster than normal and continuously select candidates as they apply, but it
+does mean this hiring action includes a programming challenge that may be difficult for some candidates;
+unfortunately the coding test is required but we anticipate that many security engineers with a coding
+background (such as Site Reliability Engineers or Software Engineers) will be able to pass it.
 
-    Washington, DC is our primary hub. All three roles also list New York City, Philadelphia, San Francisco,
-    Lakewood (CO), Chicago, Boston and Tacoma.
+We are rapidly evolving at FedRAMP and have lots of exciting work in our future. In addition to security
+assessment, you'll have the opportunity to work on cutting edge development and AI projects supporting
+the FedRAMP program as we move away from manual spreadsheet-driven processes ourselves!
 
-    These are full-time, in-office jobs. GSA may approve occasional situational telework on a case-by-case basis.
-    If you're counting on a regular work-from-home day, we can't offer you one.
+!!! warning "All GSA positions are full-time in-office at one of GSA's primary office locations."
 
-## Why Does a Security Engineer Have to Take a Coding Test?
+    Occasional and infrequent telework is available but all GSA employees are required to report 5 days a week to
+    a hub office in most circumstances. FedRAMP has no control over this hiring requirement, it is a government-wide
+    hiring restriction. GSA does not generally grant telework reasonable accommodations.
 
-GSA uses a shared certificate to hire engineers across several programs. That lets us move faster, but it
-also means **the coding challenge is required**. It can be tough even if you know security inside and out.
-If you've spent time writing code as a site reliability engineer or software engineer, that experience should help.
+    Washington DC is the FedRAMP team's largest hub with more than half of our team. New York City
+    is second, with 3 employees.
 
 !!! tip "Make sure your resume talks about FedRAMP!"
 
     There are many different teams looking at candidates - if you want to work for FedRAMP, please
     make sure that you mention us somewhere so that we can fight everyone else off!
 
-## See What We're Building
-
-We're trying to get out of the business of reviewing security in spreadsheets. Alongside assessments, you'll
-have a chance to work on software and AI projects that help us do that. Want a feel for the work before you
-apply? Pick a requirement and ask yourself what evidence would convince you a cloud service meets it.
-
-- Read the [Consolidated Rules for 2026](https://www.fedramp.gov/2026/). Could two engineers read your rule and agree on what to check?
-- Look at the [20x Phase 4 initiatives](https://www.fedramp.gov/20x/phase4/). What would you automate, and where would you still want a human to look?
-- Browse our [open-source rules](https://github.com/FedRAMP/rules), schemas and [community discussions](https://github.com/FedRAMP/community) on [FedRAMP's GitHub](https://github.com/FedRAMP). See what happens when someone tries to put a rule into practice.
-
 ## GS-15 Principal AI Software Engineer (Lead Security Engineer)
+
+- **Apply Now:** [https://www.usajobs.gov/job/883695200](https://www.usajobs.gov/job/883695200)
+- **Salary Range:** $163,023 - $197,200 _(depends on location)_
+- **Locations:** Washington DC (preferred), New York NY, Philadelphia PA, San Francisco CA, Lakewood CO, Chicago IL, Boston MA, Tacoma WA
+- **Open Until:** December, 2026 _(applications processed biweekly)_
 
 Principal AI Software Engineers / Lead Security Engineers will oversee deep dives into the security
 of some of the coolest cloud services on the planet, serve as expert advisors to the FedRAMP Director,
 and help bring the government's approach to security assessment into the current era.
 
-[Check the GS-15 posting on USAJOBS][gs-15]
-
 ## GS-14 Senior AI Software Engineer (Senior Security Engineer)
+
+- **Apply Now:** [https://www.usajobs.gov/job/883693300](https://www.usajobs.gov/job/883693300)
+- **Salary Range:** $138,595 - $197,200 _(depends on location)_
+- **Locations:** Washington DC (preferred), New York NY, Philadelphia PA, San Francisco CA, Lakewood CO, Chicago IL, Boston MA, Tacoma WA
+- **Open Until:** December, 2026 _(applications processed biweekly)_
 
 Senior AI Software Engineers / Senior Security Engineers will be diving into security packages from
 cloud services and overseeing continuous monitoring and review of their security decisions. It's a unique
 opportunity to see how the largest technology companies in the world manage compliance and be a part of
 representing the federal government's interests in security.
 
-[Check the GS-14 posting on USAJOBS][gs-14]
-
 ## GS-13 AI Software Engineer (Security Engineer)
+
+- **Apply Now:** [https://www.usajobs.gov/job/883691200](https://www.usajobs.gov/job/883691200)
+- **Salary Range:** $117,284 - $172,980 _(depends on location)_
+- **Locations:** Washington DC (preferred), New York NY, Philadelphia PA, San Francisco CA, Lakewood CO, Chicago IL, Boston MA, Tacoma WA
+- **Open Until:** December, 2026 _(applications processed biweekly)_
 
 AI Software Engineers (Security Engineers) are the backbone of FedRAMP, working with senior and lead
 engineers to peel back the inner workings of technology companies and assess the quality of their
 security decisions. They lead different stages of the review process, build tools to accelerate review,
 provide feedback on policies and framework updates, and support their agency counterparts.
 
-[Check the GS-13 posting on USAJOBS][gs-13]
-
 ## A Note on Salary and Benefits
 
-If you're new to federal service, plan on starting at Step 1 of your grade. Before you negotiate, look up
-[OPM's pay tables](https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/) for your location
-and read [OPM's rules for setting pay above Step 1](https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/superior-qualifications-and-special-needs-pay-setting-authority/).
-Then take a look at our [benefits](benefits.md) and [what we expect from you on the job](performance.md).
+Salary and benefits are standardized across the federal government, with salary ranges
+set based on the position description and specialized experience required. Candidates
+will need to negotiate initial salary within the General Schedule (GS) range, but most
+are likely to start at Step 1. We strongly recommend interested candidates research OPM and government salary ranges
+and policies around special qualification assessments and what these GS
+ranges and steps mean.
