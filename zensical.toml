@@ -1,7 +1,7 @@
 
 [project]
 site_name = "Join the FedRAMP Cybersecurity Service!"
-site_description = "Explore GS-13–GS-15 engineering roles with the FedRAMP Cybersecurity Service at GSA. Compare pay, hub offices, benefits and how to apply through USAJOBS."
+site_description = "Explore engineering roles with the FedRAMP Cybersecurity Service at GSA. Compare pay, hub offices, benefits and how to apply through USAJOBS."
 site_author = "pete@fedramp.gov"
 site_dir = "html/"
 docs_dir = "content/"
@@ -14,7 +14,6 @@ nav = [
         { "Employee Benefits" = "benefits.md" },
         { "Performance Management" = "performance.md" },
     ] },
-    { "--> return to FedRAMP.gov" = "/" },
 ]
 extra_css = ["stylesheets/custom.css"]
 extra_javascript = ["https://www.fedramp.gov/javascripts/dap.js"]    # Shim for Digital Analytics Program (DAP)
@@ -27,7 +26,7 @@ generator = false
 
 [project.theme]
 custom_dir = "overrides"
-logo = "assets/fr-only-logo-black.png"
+#logo = "assets/fr-only-logo-black.png"
 favicon = "assets/favicon.svg"
 language = "en"
 features = [
@@ -44,6 +43,8 @@ features = [
     "navigation.instant.prefetch",
     "navigation.instant.progress",
     "navigation.sections",
+    #"navigation.tabs",
+    #"navigation.tabs.sticky",
     "navigation.top",
     "navigation.tracking",
     "search.highlight",
