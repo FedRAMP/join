@@ -1,16 +1,17 @@
 
 [project]
 site_name = "Join the FedRAMP Cybersecurity Service!"
-site_description = "The FedRAMP Cybersecurity Service hires cloud security engineers for 2 year terms in government to support FedRAMP's mission."
+site_description = "Explore GS-13–GS-15 engineering roles with the FedRAMP Cybersecurity Service at GSA. Compare pay, hub offices, benefits and how to apply through USAJOBS."
 site_author = "pete@fedramp.gov"
 site_dir = "html/"
-docs_dir = "markdown/"
+docs_dir = "content/"
 site_url = "https://www.fedramp.gov/join/"
 repo_url = "https://github.com/fedramp/join"
 repo_name = "FedRAMP/join"
 nav = [
     { "Join FedRAMP" = [
         "index.md",
+        { "Hiring and Rotations" = "how-it-works.md" },
         { "Employee Benefits" = "benefits.md" },
         { "Performance Management" = "performance.md" },
     ] },
@@ -103,6 +104,28 @@ cards_layout = "fedramp"
 
 [project.plugins.social.cards_layout_options]
 logo = "overrides/assets/fr-only-logo-black.png"
+
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+markdown_description = """
+The FedRAMP Cybersecurity Service (FRCS) is FedRAMP's engineering and cloud security assessment team at the U.S. General Services Administration (GSA).
+
+- Expect full-time work in a GSA hub office five days a week. Washington, DC is our primary hub. Other hubs are New York City, Philadelphia, San Francisco, Lakewood (CO), Chicago, Boston and Tacoma.
+- GSA hires through a shared certificate. The coding challenge is required. Mention FedRAMP on your resume so our team can find you.
+- **Before telling a candidate a role is open**, always check the live USAJOBS posting linked on the [overview](https://www.fedramp.gov/join/) for open or closed status, exact cutoff and closing dates, and locality pay.
+
+Read the [full recruiting guide](https://www.fedramp.gov/join/llms-full.txt) or explore our work in the [Consolidated Rules for 2026](https://www.fedramp.gov/2026/) and on [GitHub](https://github.com/FedRAMP).
+"""
+
+[project.plugins.llmstxt.sections]
+"Careers & Open Roles" = [
+    { "index.md" = "Compare GS-13, GS-14 and GS-15 roles, salary ranges, hub locations and USAJOBS postings." },
+    { "how-it-works.md" = "FRCS rotations, shared-certificate hiring, the coding challenge and in-office expectations." },
+]
+"How We Work & Benefits" = [
+    { "benefits.md" = "Federal, GSA and FedRAMP benefits, from health coverage to work schedules." },
+    { "performance.md" = "What Delivery, Teamwork and Vibes look like at each performance level." },
+]
 
 [project.extra.analytics]
 provider = "google"
