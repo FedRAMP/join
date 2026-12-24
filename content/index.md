@@ -23,7 +23,7 @@ stakeholders, improving policy and guidance, and helping agencies adopt cloud se
 ## Compare the Roles
 
 **Check the live USAJOBS posting for your grade** to see whether it's open. Look up the exact application cutoff,
-closing date and locality pay there. We review applications on a rolling basis, so don't wait for the last day.
+closing date and locality pay there. We review candidates every two weeks. GSA sets the application cutoffs separately.
 
 | Grade | Role title | Annual salary range | Primary hub locations | USAJOBS |
 | --- | --- | --- | --- | --- |
@@ -54,9 +54,6 @@ If you've spent time writing code as a site reliability engineer or software eng
     There are many different teams looking at candidates - if you want to work for FedRAMP, please
     make sure that you mention us somewhere so that we can fight everyone else off!
 
-Read [how hiring and rotations work](how-it-works.md) for the steps from USAJOBS to the shared certificate
-and a closer look at what you'll do here.
-
 ## See What We're Building
 
 We're trying to get out of the business of reviewing security in spreadsheets. Alongside assessments, you'll
@@ -65,7 +62,7 @@ apply? Pick a requirement and ask yourself what evidence would convince you a cl
 
 - Read the [Consolidated Rules for 2026](https://www.fedramp.gov/2026/). Could two engineers read your rule and agree on what to check?
 - Look at the [20x Phase 4 initiatives](https://www.fedramp.gov/20x/phase4/). What would you automate, and where would you still want a human to look?
-- Browse our open-source rules, schemas and community discussions on [FedRAMP's GitHub](https://github.com/FedRAMP). See what happens when someone tries to put a rule into practice.
+- Browse our [open-source rules](https://github.com/FedRAMP/rules), schemas and [community discussions](https://github.com/FedRAMP/community) on [FedRAMP's GitHub](https://github.com/FedRAMP). See what happens when someone tries to put a rule into practice.
 
 ## GS-15 Principal AI Software Engineer (Lead Security Engineer)
 
@@ -97,5 +94,5 @@ provide feedback on policies and framework updates, and support their agency cou
 
 If you're new to federal service, plan on starting at Step 1 of your grade. Before you negotiate, look up
 [OPM's pay tables](https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/) for your location
-and read [how starting pay works](how-it-works.md#how-gsas-shared-certificate-hiring-works).
+and read [OPM's rules for setting pay above Step 1](https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/superior-qualifications-and-special-needs-pay-setting-authority/).
 Then take a look at our [benefits](benefits.md) and [what we expect from you on the job](performance.md).

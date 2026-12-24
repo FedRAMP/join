@@ -11,7 +11,6 @@ repo_name = "FedRAMP/join"
 nav = [
     { "Join FedRAMP" = [
         "index.md",
-        { "Hiring and Rotations" = "how-it-works.md" },
         { "Employee Benefits" = "benefits.md" },
         { "Performance Management" = "performance.md" },
     ] },
@@ -120,7 +119,6 @@ Read the [full recruiting guide](https://www.fedramp.gov/join/llms-full.txt) or 
 [project.plugins.llmstxt.sections]
 "Careers & Open Roles" = [
     { "index.md" = "Compare GS-13, GS-14 and GS-15 roles, salary ranges, hub locations and USAJOBS postings." },
-    { "how-it-works.md" = "FRCS rotations, shared-certificate hiring, the coding challenge and in-office expectations." },
 ]
 "How We Work & Benefits" = [
     { "benefits.md" = "Federal, GSA and FedRAMP benefits, from health coverage to work schedules." },
