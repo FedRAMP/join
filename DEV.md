@@ -1,11 +1,11 @@
-## AI Generated About
+## About
 
-This project showcases the FedRAMP Cybersecurity Service that hires cloud security engineers for 2 year government terms. The site is built with [Zensical](https://zensical.dev/), a modern static site generator based on Material for MkDocs.
+This site introduces candidates to engineering and security assessment work in the FedRAMP Cybersecurity Service. It is built with [Zensical](https://zensical.org/).
 
 ## Quick Start
 
 ### Prerequisites
-- Python 3.10 or later
+- Python 3.11 or later
 - Zensical (installed via pip)
 
 ### Building the Site
@@ -18,7 +18,7 @@ pip install zensical
 zensical build
 ```
 
-The site will be generated in the `html/` directory.
+The `html/` directory contains the site, `llms.txt`, `llms-full.txt` and an `index.md` next to each content page's `index.html`.
 
 ### Local Preview
 
@@ -31,14 +31,14 @@ Then open http://localhost:8000 in your browser.
 ## Project Structure
 
 ```
-├── markdown/           # Source markdown pages
+├── content/           # Markdown pages and page assets
 │   └── index.md       # Main landing page
 ├── overrides/         # Theme customizations
-│   ├── main.html      # Custom HTML template
+│   ├── partials/      # Custom HTML partials
 │   └── stylesheets/   # Custom CSS
 ├── html/              # Generated static site
 ├── zensical.toml      # Site configuration
-└── README.md          # This file
+└── DEV.md             # This file
 ```
 
 ## Configuration
@@ -54,9 +54,9 @@ The site is configured in `zensical.toml`. Key settings include:
 
 ### Adding Pages
 
-1. Create a new `.md` file in the `markdown/` directory
-2. Update the navigation in `zensical.toml`
-3. Rebuild the site with `zensical build`
+1. Create a new `.md` file in `content/` with a unique 120–160 character description in the front matter.
+2. Update `nav` and `[project.plugins.llmstxt.sections]` in `zensical.toml`.
+3. Run `zensical build --clean --strict` and check the rendered page and its Markdown export.
 
 ### Styling
 

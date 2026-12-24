@@ -1,6 +1,6 @@
 ---
 title: "Performance Management"
-description: "Performance Management at FedRAMP."
+description: "See how FedRAMP’s standardized federal performance plan rates FRCS engineers on three critical elements of the job — Delivery, Teamwork and Vibes."
 icon: lucide/user-round-cog
 ---
 

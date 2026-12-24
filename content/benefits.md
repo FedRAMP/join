@@ -1,6 +1,6 @@
 ---
 title: "Employee Benefits"
-description: "Federal benefits are mostly standardized but GSA has a few specific benefits to be aware of."
+description: "Federal and GSA benefits for FRCS engineers include FEHB (GSA pays up to 75%), TSP match on the first 5%, FERS pension, leave, transit subsidy and team perks."
 icon: lucide/smile-plus
 ---
 

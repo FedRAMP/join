@@ -1,27 +1,8 @@
 ---
 title: "Join FedRAMP!"
-description: "The FedRAMP Cybersecurity Service will help build and scale the US government's cloud security assessment program."
+description: "Compare GS-13–GS-15 AI Software Engineer roles in cloud security at FedRAMP. See FRCS pay ($117k–$197k), GSA hubs like DC and NYC, and rolling USAJOBS hiring."
 icon: lucide/cloud-sun
 ---
-
-<style>
-.hero-title {
-    font-family: 'Merriweather', serif;
-    font-size: 2rem;
-    font-weight: 200;
-    margin: 0.5rem 0;
-    line-height: 1.1;
-}
-
-.hero-subtitle {
-    font-family: 'Merriweather', serif;
-    font-size: 1rem;
-    font-weight: 100;
-    margin: 1rem 0 0 0;
-    line-height: 1.4;
-    color: #666;
-}
-</style>
 
 <div class="hero-title">We're building and scaling the US government's cloud security assessment program.</div>
 <div class="hero-subtitle">Join us in the FedRAMP Cybersecurity Service.</div>
@@ -107,7 +88,7 @@ representing the federal government's interests in security.
 - **Open Until:** December, 2026 _(applications processed biweekly)_
 
 AI Software Engineers (Security Engineers) are the backbone of FedRAMP, working with senior and lead
-engineerings to peel back the inner workings of technology companies and assess the quality of their
+engineers to peel back the inner workings of technology companies and assess the quality of their
 security decisions. They lead different stages of the review process, build tools to accelerate review,
 provide feedback on policies and framework updates, and support their agency counterparts.
 
